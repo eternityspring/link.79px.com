@@ -5,7 +5,8 @@ export const CATEGORIES = {
   Database: { zh: '数据库', en: 'Databases', icon: 'database', tone: 'database' },
   Proxy: { zh: '网络代理', en: 'Proxies', icon: 'globe', tone: 'proxy' },
   Finance: { zh: '财务支付', en: 'Finance', icon: 'wallet', tone: 'finance' },
-  Promotion: { zh: '推广平台', en: 'Promotion', icon: 'megaphone', tone: 'promotion' }
+  Promotion: { zh: '推广平台', en: 'Promotion', icon: 'megaphone', tone: 'promotion' },
+  Community: { zh: '学习社群', en: 'Communities', icon: 'globe', tone: 'other' }
 }
 
 export function categoryInfo(category) {
